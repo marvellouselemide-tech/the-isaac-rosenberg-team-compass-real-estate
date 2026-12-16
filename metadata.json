@@ -1,0 +1,6 @@
+{
+  "name": "The Isaac Rosenberg Team – Compass Real Estate",
+  "description": "Luxury real estate advisory in New York featuring a cinematic architectural walkthrough, curated demonstration residences, and private client consultation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
